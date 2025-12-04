@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me</title>
+   <style>
+    body
+    {
+        background: url(image/backgroundpink.jpeg);
+        transform: scale(0.75);
+    }
+
+
+
+
+/* Navigation */
+.navbar {
+    display: flex;
+    width: 100%;
+    height: 100px;
+    padding: 15px 60px;
+    background: transparent;
+    backdrop-filter: none;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    position: sticky;
+    top: 10;
+    z-index: 999;
+
+}
+
+.navbar a {
+    color: darkred;
+    margin-left: 60px;
+    font-size: 40px;
+    font-weight: 600;
+    border-bottom: 3px solid transparent;
+    transition: all. 55s ease;
+    line-height: 1.4;
+    border-radius: 28px;
+    text-transform: auto;
+    padding-block: 19px;
+    padding: 10px 20px;
+    margin: 0 25px;
+    font-family: papyrus;
+
+}
+.navbar a:hover{
+    color: white;
+    padding: 20px;
+    border-radius: 23px;
+    background-color: lightcoral;
+    transform: translateX(8px);
+}
+
+.about-section h2{
+    text-align: center;
+    color: darkcyan;
+    font-size: 19px;
+    margin-top: 20px;
+    background-color: thistle;
+    border-radius: 50px;
+    display: inline-block;
+    padding: 10px 25px;
+    margin: center;
+
+}
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+.container{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card{
+    background: lightpink;
+    width: 300px;
+    height: 500px;
+    margin: 40px;
+    border-radius: 15px;
+    overflow: hidden;
+
+}
+.card-image {
+   background-color: lightcoral;
+    height: 300px;
+    width: 300px;
+    margin-bottom: 15px;
+    margin-top: -30px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px dashed darkred;
+}
+.img-1{
+    background-image: url(image/selfie_edit.png);
+    width: 300px;
+    height: 300px;
+    justify-content: center;
+    margin-right: 40px;
+}
+.img-2{
+    background-image: url(image/aisyahedit2.png);
+}
+.img-3{
+    background-image: url(image/kdramaposter.jpeg);
+}
+.card:hover{
+    transform: scaleX(1.3);
+    transition:2s;
+
+}
+.button{
+    justify-content: center;
+    text-align: center;
+}
+
+.hometown-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 2px solid maroon;
+    padding: 50px;
+    margin-top: 40px;
+    border-radius: 12px;
+    background: white;
+    width: 100%;
+}
+.hometown-container:hover{
+    transform: scaleX(1.2);
+    transition: 3s;
+}
+
+.hometown-text {
+    width: 55%;
+}
+
+.hometown-text h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.hometown-text p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+.hometown-image {
+    width: 40%;
+    text-align: right;
+}
+
+.hometown-image img {
+    width: 100%;
+    max-width: 350px;
+    border-radius: 12px;
+    border: 10px dashed pink;
+}
+
+
+.container-uni{
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+.card-uni{
+    background: lightpink;
+    width: 300%;
+    height: 600px;
+    margin: 40px;
+    border-radius: 15px;
+    overflow: hidden;
+    flex-wrap: wrap;
+}
+
+.card-uni img{
+    background-color: lightcoral;
+    height: 300px;
+    width: 300px;
+    margin-bottom: 15px;
+    margin-top: -30px;
+    background-size: cover;
+    border-radius: 15px 15px 0 0;
+    display: flex;
+    border: 3px solid white;
+   
+}
+.uni-1{
+    background-image: url(image/uitm1.jpg);
+    width: 300px;
+    height: 300px;
+    justify-content: center;
+    margin-right: 40px;
+}
+.uni-2{
+    background-image: url(image/uitm2.jpg);
+
+}
+.uni-3{
+    background-image: url(image/uitm3.jpg);
+    margin-right: 50px;
+}
+.card-uni:hover{
+    transform: scaleX(1.3);
+    transition:2s;
+
+}
+.myuni{
+    text-align: center;
+    color: black;
+    font-size: 19px;
+    margin-top: 20px;
+    background-color: thistle;
+    border-radius: 50px;
+    display: inline-block;
+    padding: 10px 25px;
+    margin: center;
+    text-decoration: none;
+}
+.myuni:hover{
+    color: black;
+    background-color: maroon;
+    text-decoration: none;
+    transform: scaleX(1.2);
+    transition: 4s;
+}
+
+
+   </style>
+</head>
+<body>
+
+    <header>
+         <nav class="navbar">
+        <a href="welcome_page_aisyah.html" target="_self">Home</a>
+        <a href="about.html" target="_blank">About</a>
+        <a href="education.html" target="_blank">Education</a>
+        <a href="skills_assignment.html" target="_blank">Skills</a>
+        <a href="gallery.html" target="_blank">Gallery</a>
+    </nav>
+    </header>
+
+
+<section class="container">
+    <div class="card">
+        <div class="card-image img-1"></div>
+        <h2 style="text-align: center;"> Ი︵𐑼 ABOUT ME ༄.° </h2>
+        <p style="font-size: 15px; font-family: georgia; text-align: center; word-spacing: 1.6px">❀ My name is Wan Aisyah Saffiah Binti Mohd Nawi. I am the youngest of seven siblings.  Being the youngest in the family has helped me become a self-reliant, upbeat, and resilient person.  Nasi ayam is my favorite dish, especially the kind my mother makes, which I cherish for its heavy taste and comfortable texture.</p>
+    </div>
+
+    <div class="card">
+        <div class="card-image img-2"></div>
+        <h2 style="text-align:center;">‧₊˚✧ MY AMBITION ✧˚₊‧</h2>
+        <p style="text-align:center; font-size:15px; font-family:georgia;"> ۶۟ৎ My ambition is to create a future I can be proud of. I aim to work in a field that truly inspires me, continue improving myself, and eventually become someone who can make a positive difference to the people around me. I aim that I want to be the businesswomen in the future</p>
+    </div>
+
+    <div class="card">
+        <div class="card-image img-3"></div>
+        <h2 style="text-align:center;">⋆˚࿔ MY HOBBY 𝜗𝜚˚⋆</h2>
+
+        <p style="text-align:center; font-size:15px; font-family:georgia;"> ʚଓ My favourite hobby is watching K-dramas. I enjoy them so much that sometimes I can finish all 16 episodes in just one day. The captivating storylines, emotional moments, and charming characters always keep me glued to the screen, making time pass without me even noticing. Current favourite kdrama that i watch is Taxi Driver. </p>
+        <a href="https://www.google.com/search?sca_esv=d3b392c8b5f1cde4&q=Taxi+Driver+(South+Korean+TV+series)&si=AMgyJEs03_IawLpG0pN8Imr0quNL8BRn4IwD6UzBpqKXGhmQPZguSJxdCyq_72roPPZxCoHBvr1DaxZTpSdUNdaW6-jm03yo0FOKjsF9BGyMBk6gVvk_50ExLeruiQ4uavKYELVA8P5bToxIYZr0PHU6B24HtD0Yauo6J_PWLUUBadZMZ_oGg2c%3D&sa=X&sqi=2&ved=2ahUKEwjOs5aM3qCRAxVI3TgGHWoeOsUQ_coHegQIDxAB&ictx=0&biw=851&bih=779&dpr=1.13"> <img src="button/newbutton.png" class="button" alt="image of button" style="height: 45px;"></a>
+            
+
+    </div>
+    
+</section>
+
+    <div class="hometown-container">
+    <div class="hometown-text">
+        <h2>The Story of My Hometown - Kg Laut, Kelantan</h2>
+        <p style="font-family: georgia;">
+            My hometown, Kg. Laut in Kelantan, is a peaceful village known for its rich heritage and historical significance. One of the most important landmarks linked to this village is the original site of the old Kg. Laut Mosque, believed to be one of the oldest mosques in Malaysia. Although the mosque has since been relocated for preservation, its original site in Kg. Laut remains a meaningful symbol of the village’s cultural roots and early Islamic history. Kg. Laut may be small, but it carries a strong identity shaped by its traditions, community spirit, and historical past making it a place filled with stories worth remembering.
+        </p>
+    </div>
+
+    <div class="hometown-image">
+        <img src="image/warisan.jpg" alt="My Hometown">
+    
+</div>
+</div>
+
+
+<section class="container-uni">
+    <h2 class="myuni" style="text-align: center; align-content: center; font-weight:bold; font-family:georgia;"> MY UNIVERSITY LIFE ᶻ 𝗓 𐰁</h2>
+    <div class="card-uni">
+        <div class="card-image uni-1"></div>
+        <h2 style="text-align: center;"> MY CAMPUS ✮⋆˙</h2>
+
+        <p style="font-size: 15px; font-family: georgia; color: black;  text-align: center; word-spacing: 1.6px"> ⋆.˚ UiTM Cawangan Kelantan, located at Bukit Ilmu in Machang, offers a peaceful and green campus that is perfect for learning. The campus is equipped with modern facilities, including lecture halls, labs, and the central library, providing all the resources students need. Beyond academics, the university encourages participation in clubs, activities, and social programs, creating a vibrant community and memorable experiences for all students.</p>
+    </div>
+
+    <div class="card-uni">
+        <div class="card-image uni-2"></div>
+        <h2 style="text-align:center;"> ₊˚⊹♡ ACADEMIC LIFE‧₊˚⊹♡‧ </h2>
+
+        <p style="text-align:center; font-size:15px; font-family:georgia;"> ۶۟ৎ I am a student of Diploma in Information Science. This is the last semester i am here as a uitm students. I enjoy studying my course because it covers three unique branches which is library, records, and systems. For me, this course is special and well-balanced, and some of the subjects are easier to understand, which makes the learning process more enjoyable. My academic life at UiTM Kelantan involves attending classes, completing projects, and learning new skills through my courses. These experiences help strengthen my knowledge and support my growth as a student. </p>
+    </div>
+
+    <div class="card-uni">
+        <div class="card-image uni-3"></div>
+        <h2 style="text-align:center;"> CAMPUS ACTIVITIES 𝜗𝜚˚⋆</h2>
+
+        <p style="text-align:center; font-size:15px; font-family:georgia;  "> ʚଓ At UiTM Kelantan, I also join campus activities where I meet new friends, work in teams, and take part in events. These activities make university life more meaningful and memorable. I love to joining talk sessions with inspiring figures and influencers, as they give me new perspectives and motivation. In addition, I often take part in workshops, such as learning Canva more effectively, to improve my creativity and skills.  </p>
+
+            
+
+    </div>
+    
+</section>
+
+
+
+</div>
+</body>
+</html>
